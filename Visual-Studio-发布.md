@@ -58,13 +58,13 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
 
 你甚至可以在命令行中调用已创建好的发布配置文件：
 
-```shell
+```dotnet
 dotnet publish -p:PublishProfile=FolderProfile
 ```
 
 好处是方便添加一些不便写在发布配置文件中的属性。如版本号，方式为追加如下选项：
 
-```shell
+```dotnet
 -p:Version=X.Y.Z.W
 ```
 
